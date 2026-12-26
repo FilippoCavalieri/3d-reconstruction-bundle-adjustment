@@ -1,0 +1,7 @@
+numpy
+matplotlib==3.8
+opencv-python
+gtsam
+tqdm
+rclpy
+pyvista
